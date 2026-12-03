@@ -60,3 +60,5 @@ Water: build a powered water tower or pump, lay pipes, and choose **View water n
 City budget now imports original developed-city funds, assessments, tax rates and expenses. Open **City budget** to inspect the forecast or change taxes. Live native valuation and tax effects on demand are still in progress.
 
 Map tools: drag roads/pipes continuously; drag a rectangle to zone. The outline shows footprint, cost and blocked placement. Escape cancels zoning. Original terrain and road textures are included.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
